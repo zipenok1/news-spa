@@ -1,9 +1,7 @@
 import axios from "axios"
 
-const API_URL = 'https://testtask.sebbia.com/v1/news'
-
 const api = axios.create({
-    baseURL: API_URL
+    baseURL: import.meta.env.VITE_API_URL
 })
 
 export const getCategories = async () => {

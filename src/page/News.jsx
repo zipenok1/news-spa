@@ -10,11 +10,11 @@ function News() {
       <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600"></div>
     </div>
   )
-
+  
   return (
     <div className="min-h-screen bg-gray-50 py-8">
       <div className="container mx-auto px-4">
-        <h2 className="text-3xl font-bold text-center text-gray-800 mb-8">Новости категории</h2>
+        <h2 className="text-3xl font-bold text-center text-gray-800 mb-8">Новости</h2>
         <button 
           onClick={() => window.history.back()}
           className="text-blue-600 hover:text-blue-800 mb-6 transition-colors"
